@@ -6,4 +6,5 @@ This is a list of all the sites that use MangAdventure.
 |                        Icon                         |    Name     |           URL            |
 |:---------------------------------------------------:|:-----------:|:------------------------:|
 | ![icon](https://arc-relight.com/media/favicon.ico)  | Arc-Relight | https://arc-relight.com  |
+| ![icon](https://assortedscans.com/media/favicon.ico)  | Assorted Scans | https://assortedscans.com  |
 
