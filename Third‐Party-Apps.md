@@ -1,4 +1,4 @@
-This is a list of supported applications.
+This is a list of supported third-party apps.
 
 ## Readers
 
