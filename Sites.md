@@ -1,4 +1,4 @@
-# Sites
+### Sites
 
 This is a list of all the sites that use MangAdventure.
 <br>Feel free to add your own.
