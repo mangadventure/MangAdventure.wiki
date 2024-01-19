@@ -1,7 +1,5 @@
 This is a list of supported third-party apps.
 
-## Readers
-
 ### Android
 
 - [x] [Tachiyomi](https://web.archive.org/web/20240113224454/https://tachiyomi.org/) et al. _(add the [repository][tachiyomi])_
@@ -14,25 +12,18 @@ This is a list of supported third-party apps.
 
 ### Desktop
 
-- [ ] [Houdoku](https://houdoku.org/)
+- [x] [Houdoku](https://houdoku.org/)
+- [x] [Hakuneko](https://hakuneko.download/)
+- [ ] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server)
+- [ ] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl)
 
 ### Web
 
 - [x] [Cubari](https://proxy.cubari.moe/)
 
-## Downloaders
-
-### GUI
-
-- [x] [Hakuneko](https://hakuneko.download/)
-- [ ] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl)
-
-### TUI
+### Terminal
 
 - [ ] [mangal](https://github.com/metafates/mangal)
-
-### CLI
-
 - [ ] [manga-py](https://github.com/manga-py/manga-py)
 
 [tachiyomi]: https://mangadventure.github.io/tachiyomi-extensions/
