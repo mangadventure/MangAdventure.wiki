@@ -19,13 +19,13 @@ This is a list of supported third-party apps.
 
 ### Web
 
-- [x] [Cubari](https://proxy.cubari.moe/)
+- [x] [Cubari](https://cubari.moe/) _(prepend `https://cubari.moe/ma/` to the URL)_
 
 ### Terminal
 
 - [ ] [mangal](https://github.com/metafates/mangal)
 - [ ] [manga-py](https://github.com/manga-py/manga-py)
 
-[tachiyomi]: https://mangadventure.github.io/tachiyomi-extensions/
+[tachiyomi]: https://observeroftime.github.io/tachiyomi-extensions/
 [paperback]: https://mangadventure.github.io/paperback-extensions/
 [aidoku]: https://github.com/Skittyblock/aidoku-community-sources
