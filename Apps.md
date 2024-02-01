@@ -14,9 +14,9 @@ This is a list of supported third-party apps.
 
 - [x] [Houdoku](https://houdoku.org/)
 - [x] [Hakuneko](https://hakuneko.download/)
+- [ ] [FMD2](https://github.com/dazedcat19/FMD2)
 - [ ] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server)
 - [ ] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl)
-- [ ] [FMD2](https://github.com/dazedcat19/FMD2)
 
 ### Web
 
