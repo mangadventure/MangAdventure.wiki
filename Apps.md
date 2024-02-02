@@ -18,14 +18,19 @@ This is a list of supported third-party apps.
 - [x] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) _(install the [extension][apk])_
 - [ ] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl)
 
-### Web
+### Multi-platform
 
-- [x] [Cubari](https://cubari.moe/) _(prepend `https://cubari.moe/ma/` to the URL)_
+- [x] [Sorayomi](https://github.com/Suwayomi/Tachidesk-Sorayomi) _(install the [extension][apk])_
+- [ ] [Mangayomi](https://github.com/kodjodevf/mangayomi)
 
 ### Terminal
 
 - [ ] [mangal](https://github.com/metafates/mangal)
 - [ ] [manga-py](https://github.com/manga-py/manga-py)
+
+### Web
+
+- [x] [Cubari](https://cubari.moe/) _(prepend `https://cubari.moe/ma/` to the URL)_
 
 [apk]: https://observeroftime.github.io/tachiyomi-extensions/apk/
 [tachiyomi]: https://observeroftime.github.io/tachiyomi-extensions/
