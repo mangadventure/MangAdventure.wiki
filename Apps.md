@@ -12,10 +12,10 @@ This is a list of supported third-party apps.
 
 ### Desktop
 
-- [x] [Houdoku](https://houdoku.org/)
-- [x] [Hakuneko](https://hakuneko.download/)
+- [ ] [Houdoku](https://houdoku.org/) _([in progress](https://github.com/xgi/tiyo/pull/4))_
+- [ ] [Hakuneko](https://hakuneko.download/)
 - [ ] [FMD2](https://github.com/dazedcat19/FMD2)
-- [ ] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server)
+- [x] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) _(install the [extension][apk])_
 - [ ] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl)
 
 ### Web
@@ -27,6 +27,7 @@ This is a list of supported third-party apps.
 - [ ] [mangal](https://github.com/metafates/mangal)
 - [ ] [manga-py](https://github.com/manga-py/manga-py)
 
+[apk]: https://observeroftime.github.io/tachiyomi-extensions/apk/
 [tachiyomi]: https://observeroftime.github.io/tachiyomi-extensions/
 [paperback]: https://mangadventure.github.io/paperback-extensions/
 [aidoku]: https://github.com/Skittyblock/aidoku-community-sources
