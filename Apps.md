@@ -14,7 +14,7 @@ This is a list of supported third-party apps.
 ### Desktop
 
 - [ ] [Houdoku](https://houdoku.org/) _([in progress](https://github.com/xgi/tiyo/pull/4))_
-- [ ] [Hakuneko](https://hakuneko.download/) _(will **not** be supported)_
+- [ ] ~~[Hakuneko](https://hakuneko.download/)~~ _(will **not** be supported)_
 - [ ] [FMD2](https://github.com/dazedcat19/FMD2)
 - [x] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) _(install the [extension][apk])_
 - [ ] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl)
