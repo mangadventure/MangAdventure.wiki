@@ -13,7 +13,7 @@ This is a list of supported third-party apps.
 
 ### Desktop
 
-- [ ] [Houdoku](https://houdoku.org/) _([in progress](https://github.com/xgi/tiyo/pull/4))_
+- [x] [Houdoku](https://houdoku.org/)
 - [ ] ~~[Hakuneko](https://hakuneko.download/)~~ _(will **not** be supported)_
 - [ ] [FMD2](https://github.com/dazedcat19/FMD2)
 - [x] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) _(install the [extension][apk])_
