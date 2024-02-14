@@ -13,11 +13,11 @@ This is a list of supported third-party apps.
 
 ### Desktop
 
-- [x] [Houdoku](https://houdoku.org/)
+- [ ] [Houdoku](https://houdoku.org/) _(wait for update)_
 - [ ] ~~[Hakuneko](https://hakuneko.download/)~~ _(will **not** be supported)_
 - [ ] [FMD2](https://github.com/dazedcat19/FMD2)
 - [x] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) _(install the [extension][apk])_
-- [ ] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl)
+- [ ] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl) _(wait for update)_
 
 ### Multi-platform
 
