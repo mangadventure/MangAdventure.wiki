@@ -23,6 +23,7 @@ This is a list of supported third-party apps.
 
 - [x] [Sorayomi](https://github.com/Suwayomi/Tachidesk-Sorayomi) _(install the [extension][apk])_
 - [ ] [Mangayomi](https://github.com/kodjodevf/mangayomi)
+- [ ] [Miru](https://miru.js.org/en/)
 
 ### Terminal
 
