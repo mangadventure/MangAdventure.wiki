@@ -17,7 +17,6 @@ This is a list of supported third-party apps.
 - [ ] ~~[Hakuneko](https://hakuneko.download/)~~ _(will **not** be supported)_
 - [ ] [FMD2](https://github.com/dazedcat19/FMD2)
 - [x] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) _(install the [extension][apk])_
-- [ ] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl) _(wait for update)_
 
 ### Multi-platform
 
@@ -27,6 +26,7 @@ This is a list of supported third-party apps.
 
 ### Terminal
 
+- [x] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl)
 - [ ] [mangal](https://github.com/metafates/mangal)
 - [ ] [manga-py](https://github.com/manga-py/manga-py)
 
