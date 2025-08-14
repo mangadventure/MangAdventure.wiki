@@ -15,7 +15,7 @@ This is a list of supported third-party apps.
 
 - [x] [Houdoku](https://houdoku.org/)
 - [ ] ~~[Hakuneko](https://hakuneko.download/)~~ _(will **not** be supported)_
-- [ ] [FMD2](https://github.com/dazedcat19/FMD2)
+- [x] [FMD2](https://github.com/dazedcat19/FMD2)
 - [x] [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) _(install the [extension][apk])_
 
 ### Multi-platform
