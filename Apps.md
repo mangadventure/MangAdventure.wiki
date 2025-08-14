@@ -34,7 +34,7 @@ This is a list of supported third-party apps.
 
 - [x] [Cubari](https://cubari.moe/) _(prepend `https://cubari.moe/ma/` to the URL)_
 
-[apk]: https://observeroftime.github.io/tachiyomi-extensions/apk/
-[tachiyomi]: https://observeroftime.github.io/tachiyomi-extensions/
+[apk]: https://observeroftime.frama.io/tachiyomi-extensions/apk/
+[tachiyomi]: https://observeroftime.frama.io/tachiyomi-extensions/
 [paperback]: https://mangadventure.github.io/paperback-extensions/
 [aidoku]: https://github.com/Skittyblock/aidoku-community-sources
