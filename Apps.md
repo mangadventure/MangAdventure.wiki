@@ -4,7 +4,7 @@ This is a list of supported third-party apps.
 
 - [x] [Tachiyomi](https://web.archive.org/web/20240113224454/https://tachiyomi.org/) et al. _(add the [repository][tachiyomi])_
 - [x] [Kotatsu](https://kotatsu.app/)
-- [ ] [OtakuWorld](https://github.com/jakepurple13/OtakuWorld) _(formerly MangaWorld)_
+- [ ] [OtakuWorld](https://github.com/jakepurple13/OtakuWorld)
 
 ### iOS
 
