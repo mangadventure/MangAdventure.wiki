@@ -28,7 +28,7 @@ This is a list of supported third-party apps.
 
 - [x] [Kotatsu-dl](https://github.com/KotatsuApp/kotatsu-dl)
 - [ ] [mangal](https://github.com/metafates/mangal)
-- [ ] [manga-py](https://github.com/manga-py/manga-py)
+- [ ] [gallery-dl](https://github.com/mikf/gallery-dl)
 
 ### Web
 
