@@ -3,8 +3,7 @@ This is a list of supported third-party apps.
 ### Android
 
 - [x] [Tachiyomi](https://web.archive.org/web/20240113224454/https://tachiyomi.org/) et al. _(add the [repository][tachiyomi])_
-- [x] [Kotatsu](https://kotatsu.app/)
-- [x] [Futon](https://futonapp.pages.dev/)
+- [x] [Kotatsu](https://kotatsu.app/) / [Futon](https://futonapp.pages.dev/)
 - [ ] [OtakuWorld](https://github.com/jakepurple13/OtakuWorld)
 
 ### iOS
